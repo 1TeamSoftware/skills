@@ -16,15 +16,15 @@ Explore our products: [https://1teamsoftware.com/](https://1teamsoftware.com/)
 
 ## Available Skills
 
-- \`wp-cloudsync-master\`: Guide and reference for 1TeamSoftware's WP CloudSync Master plugin.
-- \`woocommerce/woocommerce-rest-api\`: Comprehensive WooCommerce REST API v3 reference and operational guide.
-- \`woocommerce/woocommerce-wp-cli\`: Comprehensive WooCommerce WP-CLI command reference and operational guide.
-- \`wordpress/wordpress-wp-cli\`: Comprehensive WordPress WP-CLI command reference covering all 350+ commands.
-- \`wordpress/gutenberg-previewer\`: Quickly spin up a local WordPress Playground instance to preview Gutenberg HTML.
+- `1teamsoftware/wp-cloudsync-master`: Guide and reference for 1TeamSoftware's WP CloudSync Master plugin.
+- `woocommerce/woocommerce-rest-api`: Comprehensive WooCommerce REST API v3 reference and operational guide.
+- `woocommerce/woocommerce-wp-cli`: Comprehensive WooCommerce WP-CLI command reference and operational guide.
+- `wordpress/wordpress-wp-cli`: Comprehensive WordPress WP-CLI command reference covering all 350+ commands.
+- `wordpress/gutenberg-previewer`: Quickly spin up a local WordPress Playground instance to preview Gutenberg HTML.
 
 ## Install Skills
 
-Install skills from this repository with \`npx\`:
+Install skills from this repository with `npx`:
 
 ```bash
 npx skills add https://github.com/1TeamSoftware/skills --skill <skill-path>
@@ -33,9 +33,9 @@ npx skills add https://github.com/1TeamSoftware/skills --skill <skill-path>
 Example:
 
 ```bash
-npx skills add https://github.com/1TeamSoftware/skills --skill woocommerce/woocommerce-wp-cli
+npx skills add https://github.com/1TeamSoftware/skills --skill 1teamsoftware/wp-cloudsync-master
 ```
 
 We will also publish these skills to [skills.sh](https://skills.sh/).
 
-For repository-based installs and skills directory discovery, each skill must include a \`SKILL.md\` file with valid frontmatter (\`name\` and \`description\`).
+For repository-based installs and skills directory discovery, each skill must include a `SKILL.md` file with valid frontmatter (`name` and `description`).
