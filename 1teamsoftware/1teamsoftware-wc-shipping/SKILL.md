@@ -24,8 +24,7 @@ This skill is the entry point. Read this file to get your bearings — the carri
 
 | When the goal is to… | Use this subskill | Edition |
 |----------------------|-------------------|---------|
-| Set up shipping from scratch | [`setup-wizard`](skills/setup-wizard/SKILL.md) | Free |
-| Set up everything end to end, including labels and tracking | [`setup-shipping`](skills/setup-shipping/SKILL.md) | PRO |
+| Set up shipping (Free + PRO) | [`setup-shipping`](skills/setup-shipping/SKILL.md) | Free + PRO |
 | Set origin, API keys, services, and zones | [`configure-shipping`](skills/configure-shipping/SKILL.md) | Free |
 | Find products missing weight or dimensions | [`audit-products`](skills/audit-products/SKILL.md) | Free |
 | Choose a box set from the catalog | [`select-boxes`](skills/select-boxes/SKILL.md) | Free |
@@ -35,7 +34,7 @@ This skill is the entry point. Read this file to get your bearings — the carri
 | Diagnose rate, label, or connection failures | [`troubleshoot-shipping`](skills/troubleshoot-shipping/SKILL.md) | PRO |
 | Look up a command's arguments or output shape | [`cli-reference`](skills/cli-reference/SKILL.md) | Free |
 
-`setup-wizard` and `setup-shipping` are themselves orchestrators: they chain the audit, box-selection, configuration, and verification subskills into one full setup. Start there when the user just says "set up my shipping."
+`setup-shipping` is itself an orchestrator: it chains the audit, box-selection, configuration, and verification subskills into one full setup, and it serves both Free and PRO (labels and tracking phases run only when PRO is active and the merchant wants them). Start there when the user just says "set up my shipping."
 
 ## Supported Plugins
 
