@@ -16,6 +16,7 @@ Explore our products: [https://1teamsoftware.com/](https://1teamsoftware.com/)
 
 ## Available Skills
 
+- `1teamsoftware/ai-gateway-woocommerce-mcp`: Connect Claude, ChatGPT, Cursor, Claude Code or Gemini CLI to a WooCommerce store through the AI Gateway MCP server, and change store data safely.
 - `1teamsoftware/wp-cloudsync-master`: Guide and reference for 1TeamSoftware's WP CloudSync Master plugin.
 - `woocommerce/woocommerce-rest-api`: Comprehensive WooCommerce REST API v3 reference and operational guide.
 - `woocommerce/woocommerce-wp-cli`: Comprehensive WooCommerce WP-CLI command reference and operational guide.
