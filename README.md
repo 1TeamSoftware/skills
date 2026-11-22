@@ -1,5 +1,7 @@
 # 1TeamSoftware Skills for WordPress and WooCommerce
 
+[![skills.sh](https://skills.sh/b/1TeamSoftware/skills)](https://skills.sh/1TeamSoftware/skills)
+
 This is the official skills repository for [1TeamSoftware](https://1teamsoftware.com/), a software company that develops WordPress plugins and WooCommerce extensions for growing eCommerce businesses.
 
 We build tools for merchants, agencies, and developers who need reliable WordPress and WooCommerce automation, integrations, performance improvements, and scalable store operations.
