@@ -42,7 +42,9 @@ When the user asks to preview, test, or render a Gutenberg block HTML file (typi
    *The default port is 8080. If that port is in use, supply a different one instead.*
 
 2. **Wait for the server to start:**
-   The script will use `@wp-playground/cli` to set up a minimal block theme in a `.playground-preview-theme` folder within the current directory and host the server at `http://127.0.0.1:<port>`. It may take ~10-15 seconds for the Playground to boot.
+   The script will use `@wp-playground/cli` to load the minimal block theme bundled in this skill (`assets/preview-theme`) and host the server at `http://127.0.0.1:<port>`. It may take ~10-15 seconds for the Playground to boot.
+
+   Leave the server running while you work: it reads the file on every request, so after an edit just reload the page.
 
 3. **Verify the Layout with Browser Subagent:**
    Once the server is running, you **MUST** automatically launch a browser `subagent` to navigate to `http://127.0.0.1:<port>`.
@@ -53,7 +55,6 @@ When the user asks to preview, test, or render a Gutenberg block HTML file (typi
 
 ## Related Skills & Best Practices
 
-- **Block Generation:** If the user needs help writing or generating the Gutenberg block HTML itself (e.g., they need to create a layout but don't know the exact block markup), you should first use the **`wp-block-development`** skill to learn how to properly construct or scaffold the blocks before previewing them here. 
-  - If the `wp-block-development` skill is missing, you can install it using: `npx skills add https://github.com/wordpress/agent-skills --skill wp-block-development`
+- **Block Generation:** If the user needs help writing or generating the Gutenberg block HTML itself (e.g., they need to create a layout but don't know the exact block markup), you should first use the **`wp-block-development`** skill, if it is installed, to learn how to properly construct or scaffold the blocks before previewing them here.
 - **Dynamic Ports:** Always specify the port dynamically if 8080 is blocked.
 - **Valid Markup:** Ensure the user's text file consists of valid Gutenberg blocks (e.g. `<!-- wp:group -->...<!-- /wp:group -->`).
