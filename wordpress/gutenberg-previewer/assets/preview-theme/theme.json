@@ -1,0 +1,19 @@
+{
+    "version": 2,
+    "settings": {
+        "useRootPaddingAwareAlignments": true,
+        "layout": {
+            "contentSize": "840px",
+            "wideSize": "1200px"
+        }
+    },
+    "styles": {
+        "spacing": {
+            "padding": { "top": "0", "right": "24px", "bottom": "0", "left": "24px" }
+        },
+        "typography": {
+            "fontFamily": "system-ui, sans-serif",
+            "lineHeight": "1.6"
+        }
+    }
+}
