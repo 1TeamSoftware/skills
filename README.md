@@ -27,16 +27,16 @@ Explore our products: [https://1teamsoftware.com/](https://1teamsoftware.com/)
 
 ## Install Skills
 
-Install skills from this repository with `npx`:
+Install skills from this repository with `npx`. The skill name is the last part of the paths above:
 
 ```bash
-npx skills add https://github.com/1TeamSoftware/skills --skill <skill-path>
+npx skills add https://github.com/1TeamSoftware/skills --skill <skill-name>
 ```
 
 Example:
 
 ```bash
-npx skills add https://github.com/1TeamSoftware/skills --skill 1teamsoftware/wp-cloudsync-master
+npx skills add https://github.com/1TeamSoftware/skills --skill wp-cloudsync-master
 ```
 
 We will also publish these skills to [skills.sh](https://skills.sh/).
